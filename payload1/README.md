@@ -1,5 +1,5 @@
 
-# Cowrie Payload Dataset
+# Cowrie Payload Dataset 1
 
 This directory contains 100 unique, harmless text payloads.
 
