@@ -1,0 +1,13 @@
+HONEYPOT RESEARCH TEST PAYLOAD
+
+Payload ID: 029
+Project: Three Node AWS Honeypot Lab
+Target: PDC1 - Cowrie
+Purpose: Benign file download and IOC collection test
+Generated: 2026-12-01T16:09:58Z
+
+This is a harmless research test file.
+It contains no executable instructions.
+It is used to evaluate file download logging and SHA256 verification.
+
+Experiment ID: COWRIE-TEST-029
